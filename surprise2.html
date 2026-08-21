@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>S & F | 2 Years of Us ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: radial-gradient(circle at top, #5b1227, #16050b 70%);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* Floating hearts */
+body::before,
+body::after {
+    content: "♡";
+    position: fixed;
+    font-size: 100px;
+    color: rgba(255, 180, 200, 0.08);
+    z-index: -1;
+    animation: float 5s infinite ease-in-out;
+}
+
+body::before {
+    top: 8%;
+    left: 7%;
+}
+
+body::after {
+    bottom: 8%;
+    right: 7%;
+    animation-delay: 2s;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.page {
+    display: none;
+    width: 100%;
+    max-width: 680px;
+    text-align: center;
+    animation: fadeIn 0.8s ease;
+}
+
+.page.active {
+    display: block;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 30px;
+    padding: 55px 45px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+}
+
+.initials {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 50px;
+    letter-spacing: 10px;
+    color: #ffd6df;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 58px;
+    line-height: 1.05;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 40px;
+    color: #ffd6df;
+    margin: 25px 0;
+}
+
+.divider {
+    color: #ff9eb5;
+    font-size: 22px;
+    margin-bottom: 28px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #f5dfe5;
+    margin-bottom: 20px;
+}
+
+.big-text {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 29px;
+    font-weight: 600;
+    color: white;
+}
+
+.romantic {
+    background: rgba(255, 180, 200, 0.08);
+    padding: 20px;
+    border-radius: 18px;
+    color: #ffd6df;
+}
+
+.signature {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 27px;
+    color: #fff;
+}
+
+.btn {
+    margin-top: 15px;
+    padding: 15px 32px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #ff5c8a, #ff8fab);
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 10px 30px rgba(255, 92, 138, 0.3);
+}
+
+.btn:hover {
+    transform: translateY(-3px) scale(1.04);
+}
+
+.ring {
+    font-size: 70px;
+    animation: float 2s infinite ease-in-out;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    min-height: 90px;
+}
+
+.yes-btn,
+.no-btn {
+    padding: 15px 32px;
+    border: none;
+    border-radius: 50px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.yes-btn {
+    background: linear-gradient(135deg, #ff5c8a, #ff8fab);
+    color: white;
+    box-shadow: 0 10px 30px rgba(255, 92, 138, 0.3);
+    transition: 0.3s;
+}
+
+.yes-btn:hover {
+    transform: scale(1.08);
+}
+
+.no-btn {
+    background: white;
+    color: #7a1831;
+    transition: left 0.2s, top 0.2s;
+}
+
+#answer {
+    margin-top: 25px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+    color: #ffd6df;
+    font-weight: bold;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+@media(max-width: 600px) {
+
+    .card {
+        padding: 40px 25px;
+    }
+
+    h1 {
+        font-size: 44px;
+    }
+
+    h2 {
+        font-size: 34px;
+    }
+
+    .initials {
+        font-size: 40px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    .big-text {
+        font-size: 25px;
+    }
+
+    .buttons {
+        gap: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+
+    <div class="card">
+
+        <div class="initials">S & F</div>
+
+        <h1>Happy 2 Years of Us ❤️</h1>
+
+        <div class="divider">✦ ─── ♡ ─── ✦</div>
+
+        <p class="big-text">
+            Two years. Countless memories.
+            One beautiful us. ❤️
+        </p>
+
+        <p>
+            From our little conversations to our biggest memories,
+            every moment became special simply because
+            it was with you.
+        </p>
+
+        <p>
+            Two years ago, maybe we didn't know
+            how much this journey would mean to us...
+        </p>
+
+        <p class="romantic">
+            But today, here we are.
+            Still choosing each other,
+            still caring,
+            still making memories,
+            and still writing our story. 🤍
+        </p>
+
+        <p class="signature">
+            Happy Anniversary, meri jaan ❤️<br>
+            Shoonnuuuu, Alhamdulillah for us.
+        </p>
+
+        <button class="btn" onclick="nextPage(2)">
+            Continue ❤️
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+
+    <div class="card">
+
+        <div class="initials">S ♡ F</div>
+
+        <h1>My Favourite Person</h1>
+
+        <div class="divider">✦ ─── ♡ ─── ✦</div>
+
+        <p>
+            Somewhere between the laughs,
+            the silly talks,
+            the arguments,
+            the missing each other
+            and all our little moments...
+        </p>
+
+        <p class="big-text">
+            You became my person. ❤️
+        </p>
+
+        <p>
+            Meri jaan, you became such a beautiful
+            part of my life that now I can't imagine
+            some moments without thinking of you.
+        </p>
+
+        <p>
+            And Shoonnuuuu...
+            if these two years taught me anything,
+            it is that the most beautiful journeys
+            are the ones shared with someone special.
+        </p>
+
+        <p class="romantic">
+            May Allah protect what is beautiful between us,
+            keep our hearts sincere,
+            give us sabr during difficulties,
+            and if we are خير for each other,
+            unite us in the most beautiful halal way. 🤲🏻🤍
+        </p>
+
+        <p class="signature">
+            Two years down...<br>
+            In Sha Allah, forever to go. ♾️
+        </p>
+
+        <button class="btn" onclick="nextPage(3)">
+            One Last Question... 👀❤️
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+
+    <div class="card">
+
+        <div class="initials">S & F</div>
+
+        <div class="ring">💍</div>
+
+        <h1>Will You Marry Me?</h1>
+
+        <div class="divider">✦ ─── ♡ ─── ✦</div>
+
+        <p class="big-text">
+            Meri jaan... Shoonnuuuu... ❤️
+        </p>
+
+        <p>
+            After two beautiful years of us,
+            I don't just want more memories with you...
+        </p>
+
+        <p>
+            I want the future with you.
+            The happy days, the difficult days,
+            the duas, the celebrations,
+            and all the little moments in between.
+        </p>
+
+        <p class="romantic">
+            May Allah fill our future with love,
+            mercy, peace and barakah.
+            May He unite us in a beautiful halal way
+            and keep us together if we are خير
+            for each other in this life and the Hereafter.
+            Ameen. 🤲🏻🤍
+        </p>
+
+        <h2>So... will you marry me? 💍❤️</h2>
+
+        <div class="buttons">
+
+            <button class="yes-btn" onclick="sayYes()">
+                YESSS ❤️
+            </button>
+
+            <button class="no-btn" id="noBtn">
+                No 🙄
+            </button>
+
+        </div>
+
+        <div id="answer"></div>
+
+    </div>
+
+</div>
+
+</div>
+
+
+<script>
+
+function nextPage(pageNumber) {
+
+    document.querySelectorAll(".page").forEach(page => {
+        page.classList.remove("active");
+    });
+
+    document
+        .getElementById("page" + pageNumber)
+        .classList.add("active");
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+
+/* ESCAPING NO BUTTON */
+
+const noBtn = document.getElementById("noBtn");
+
+function moveNoButton() {
+
+    const buttonWidth = noBtn.offsetWidth;
+    const buttonHeight = noBtn.offsetHeight;
+
+    const maxX = window.innerWidth - buttonWidth - 20;
+    const maxY = window.innerHeight - buttonHeight - 20;
+
+    const randomX = Math.random() * maxX;
+    const randomY = Math.random() * maxY;
+
+    noBtn.style.position = "fixed";
+    noBtn.style.left = randomX + "px";
+    noBtn.style.top = randomY + "px";
+}
+
+noBtn.addEventListener("mouseover", moveNoButton);
+noBtn.addEventListener("mouseenter", moveNoButton);
+noBtn.addEventListener("touchstart", moveNoButton);
+
+
+/* YES BUTTON */
+
+function sayYes() {
+
+    document.getElementById("answer").innerHTML = `
+        ALHAMDULILLAH!!! 😭❤️💍<br><br>
+        YAYYYYY!!! YOU SAID YESSSS!!! 🥹❤️<br><br>
+        S & F — 2 years down,<br>
+        a lifetime to go, In Sha Allah. ♾️🤍
+    `;
+
+    document.querySelector(".yes-btn").innerHTML =
+        "SHE SAID YESSS 💍❤️";
+
+    noBtn.style.display = "none";
+}
+
+</script>
+
+</body>
+</html>
